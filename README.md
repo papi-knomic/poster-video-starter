@@ -4,6 +4,12 @@ Make a short promo video for your product by describing it to an AI coding assis
 
 You get a vertical (9:16) and a square (1:1) MP4, each with original music, in the "poster" style: one claim per screen, flat colour, huge type, cuts on the beat.
 
+<p align="center">
+  <img src="docs/example.gif" alt="The example video: Posta's features, one per colour panel, in large type" width="420" />
+</p>
+
+<p align="center"><a href="docs/example.mp4">Watch it with the music</a></p>
+
 This is the setup we use for [Posta](https://getposta.co)'s own launch videos. Posta is a social media scheduler: write a post once and send it to Instagram, Facebook, TikTok, LinkedIn, Threads, X, YouTube and Telegram. The example in this folder is a Posta video, so you can render it first to see what you'll get, then swap in your own product.
 
 ## What you need
