@@ -7,6 +7,8 @@ description: Make a short poster-style promo video (flat colour panels, huge typ
 
 This project turns a list of short claims into a vertical and a square video with music. Each claim gets one full-screen colour panel with a few huge words. It must read with the sound off.
 
+The project ships with an example film for Posta (getposta.co), the social media scheduler whose team made this starter. Replace all of it (name, logo, colours and every panel) with the user's own product; none of Posta's claims or colours should remain in their video.
+
 ## Before you write anything
 
 Ask the user for what you don't have. Don't invent it.

@@ -1,21 +1,21 @@
 {
     "brand": {
-        "name": "Kiosk",
-        "logo": null,
+        "name": "Posta",
+        "logo": "posta-logo.svg",
         "colours": {
-            "ink": "#1F1A2E",
+            "ink": "#281D30",
             "cream": "#FFF6E5",
-            "accent": "#FFC93C",
-            "panels": ["#FFC93C", "#FF7A45", "#3DB8E8", "#1FA97A", "#F0527A"]
+            "accent": "#FFB000",
+            "panels": ["#FFB000", "#FF6B3D", "#48CAE4", "#14B86A", "#F94C66"]
         }
     },
     "panels": [
-        { "kind": "title", "bars": 1, "headline": "Sell from your phone." },
-        { "kind": "list", "bars": 2, "headline": "One shop. Every channel.", "items": ["WhatsApp", "Instagram", "Your own link", "In person"], "note": "Orders land in one place." },
-        { "kind": "words", "bars": 1, "headline": "Add a product in seconds.", "note": "Photo, price, done." },
-        { "kind": "words", "bars": 1, "headline": "Get paid straight away." },
-        { "kind": "number", "bars": 1, "headline": "See what sells.", "value": 1284, "label": "orders this month" },
+        { "kind": "title", "bars": 1, "headline": "Everything for your socials." },
+        { "kind": "list", "bars": 2, "headline": "8 channels.", "items": ["Instagram", "Facebook", "TikTok", "LinkedIn", "Threads", "X", "YouTube", "Telegram"], "note": "Write once. Post to all of them." },
+        { "kind": "words", "bars": 1, "headline": "Queue the week.", "note": "Captions adjusted for each channel." },
+        { "kind": "words", "bars": 1, "headline": "Clients approve by link.", "note": "No login needed." },
+        { "kind": "words", "bars": 1, "headline": "See what worked.", "note": "Then send it as a report." },
         { "kind": "words", "bars": 1, "headline": "Phone apps.", "tag": "Soon" },
-        { "kind": "end", "bars": 1.5, "lines": ["Open your shop.", "Start selling."], "button": "kiosk.example", "note": "Free to start" }
+        { "kind": "end", "bars": 1.5, "lines": ["Plan once.", "Post everywhere."], "button": "getposta.co", "note": "From ₦4,000 a month · Free trial" }
     ]
 }

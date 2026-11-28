@@ -1,0 +1,15 @@
+<svg width="200" height="200" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Posta icon refinement</title>
+  <desc id="desc">A warm gradient rounded square with a bold geometric P and a forward arrow in its counter.</desc>
+  <defs>
+    <linearGradient id="posta-icon-gradient" x1="0" y1="0" x2="200" y2="200" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFB000"/>
+      <stop offset="0.5" stop-color="#FF6B3D"/>
+      <stop offset="1" stop-color="#F94C66"/>
+    </linearGradient>
+  </defs>
+  <rect width="200" height="200" rx="44" fill="url(#posta-icon-gradient)"/>
+  <rect x="54" y="48" width="28" height="110" rx="6" fill="#071A1D"/>
+  <path d="M54 48h50a38 38 0 0 1 0 76H54V48Z" fill="#071A1D"/>
+  <path d="M82 76H100V64L124 86L100 108V96H82V76Z" fill="url(#posta-icon-gradient)"/>
+</svg>
