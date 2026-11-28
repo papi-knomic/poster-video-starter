@@ -1,0 +1,24 @@
+{
+  "name": "poster-video-starter",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "studio": "remotion studio src/index.tsx",
+    "typecheck": "tsc --noEmit",
+    "score": "node tools/score.mjs",
+    "stills": "node render.mjs stills",
+    "render": "node render.mjs video"
+  },
+  "dependencies": {
+    "@remotion/bundler": "4.0.521",
+    "@remotion/cli": "4.0.521",
+    "@remotion/google-fonts": "4.0.521",
+    "@remotion/renderer": "4.0.521",
+    "@types/react": "19.2.18",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "remotion": "4.0.521",
+    "typescript": "5.9.3"
+  }
+}
